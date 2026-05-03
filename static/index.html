@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Suraj Video Call</title>
+    <link rel="stylesheet" href="/static/styles.css?v=2" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Local WebRTC room</p>
+          <h1>Suraj Video Call</h1>
+        </div>
+        <div class="room-actions">
+          <button id="newRoomButton" type="button">New room</button>
+          <button id="copyButton" type="button">Copy link</button>
+        </div>
+      </section>
+
+      <section class="stage" aria-label="Video call">
+        <div id="remoteGrid" class="remote-grid">
+          <div id="remotePlaceholder" class="placeholder">Waiting for someone to join</div>
+        </div>
+        <div class="video-wrap local">
+          <video id="localVideo" autoplay playsinline muted></video>
+          <span class="video-label">You</span>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Call controls">
+        <button id="startButton" type="button" class="primary">Start camera</button>
+        <button id="muteButton" type="button" disabled>Mute</button>
+        <button id="cameraButton" type="button" disabled>Camera off</button>
+        <button id="leaveButton" type="button" disabled>Leave</button>
+      </section>
+
+      <section class="status-line">
+        <span id="statusDot" class="dot"></span>
+        <span id="statusText">Create or share this room, then start your camera.</span>
+      </section>
+    </main>
+
+    <script src="/static/app.js?v=2"></script>
+  </body>
+</html>
